@@ -1,0 +1,48 @@
+# Welcome to the rockpaperscissors wiki!
+
+The steps taken to make this project will be detailed below starting with the algorithm. This game will pit the user against the computer. The user will make a selection, while the computer's selection will be random. The reader will get a message telling them if they won or lost, and which combination made them lose.
+
+# Algorithm
+
+The player will select from rock, paper, and scissors and type their choice into the prompt.
+
+The computer's selection will be made randomly from a list of rock, paper, and scissors.
+
+The two choices will be compared, and based on a set of defined winning and losing pairs, a winner will be picked.
+
+The user will get an alert telling them "You win/lose! Winning choice beats losing choice."
+
+#Pseudocode
+
+## For the first iteration, the game will have one round
+
+Prompt the user to type in their selection. The selection will not be case sensitive, but it must be spelled correctly. The selection will be contained in the playerSelection variable. playerSelection will be a string.
+
+The function, getComputerChoice will randomly return either rock paper or scissors. The returned answer will be placed in the computerSelection variable. computerSelection will be a string.
+
+The function game() will take playerSelection and computerSelection as parameters. It will then cycle through an if/else or switch conditional statement to determine who the winner is. The winner will then receive an alert message informing them of the outcome. There will be two parts to the text. "Win" or "Lose" will be the result variable, and then "Paper"(playerSelection) "beats" "rock"(computerSelection) for example.  
+
+PROMPT --> playerSelection
+getComputerChoice --> computerSelection
+game (playerSelection, computerSelection) {
+     if playerSelection == 'rock' && computerSelection == 'scissors'
+         result = 'win!'
+     else if playerSelection == 'rock' && computerSelection == 'paper'
+         result = 'lose!'
+     
+     else if .... for scissors and paper}
+     if (result = 'win!') {
+         winner = playerSelection
+         loser =  computerSelection
+}    else {
+         winner = computerSelection
+         loser = playerSelection
+}
+     
+print to user "You " + result! winner "beats" loser
+
+
+
+
+
+
