@@ -22,24 +22,29 @@ The function, getComputerChoice will randomly return either rock paper or scisso
 
 The function game() will take playerSelection and computerSelection as parameters. It will then cycle through an if/else or switch conditional statement to determine who the winner is. The winner will then receive an alert message informing them of the outcome. There will be two parts to the text. "Win" or "Lose" will be the result variable, and then "Paper"(playerSelection) "beats" "rock"(computerSelection) for example.  
 
-PROMPT --> playerSelection
-getComputerChoice --> computerSelection
-game (playerSelection, computerSelection) {
-     if playerSelection == 'rock' && computerSelection == 'scissors'
-         result = 'win!'
-     else if playerSelection == 'rock' && computerSelection == 'paper'
-         result = 'lose!'
+`PROMPT --> playerSelection`
+
+`getComputerChoice --> computerSelection`
+
+`function game (playerSelection, computerSelection) {`
+
+     `if playerSelection == 'rock' && computerSelection == 'scissors'`
+
+         `result = 'win!'`
+
+     `else if playerSelection == 'rock' && computerSelection == 'paper'`
+         `result = 'lose!'`
      
-     else if .... for scissors and paper}
-     if (result = 'win!') {
-         winner = playerSelection
-         loser =  computerSelection
-}    else {
-         winner = computerSelection
-         loser = playerSelection
-}
+     `else if .... for scissors and paper}`
+     `if (result = 'win!') {`
+         `winner = playerSelection`
+         `loser =  computerSelection`}
+      else {`
+         `winner = computerSelection`
+         `loser = playerSelection`}
+ 
      
-print to user "You " + result! winner "beats" loser
+`print(to user "You " + result! winner "beats" loser`)
 
 
 
