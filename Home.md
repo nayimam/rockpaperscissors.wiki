@@ -50,7 +50,7 @@ The function game() will take playerSelection and computerSelection as parameter
 
 # Second version: 5 rounds with a tally
 
-## Pseudocode
+##  Algorithm 
 The final version of my initial, one-round game code works this way:
 
 * Prompts player selection
@@ -63,7 +63,22 @@ The final version of my initial, one-round game code works this way:
 
 The next iteration of the game will be more complex.
 
-I will need to use a for loop to play 5 rounds of the game, then keep a score, and report the final tally to the user.
+I will need to use a for loop to play 5 rounds of the game, then keep a score, and report the final tally to the user. 
+
+The second iteration should have fewer functions. The initial algorithm for a 5 round game of rock, paper, scissors is:
+
+For loops 0-4 this single function playRound does the following
+  The player is prompted and makes a choice between rock, paper, and scissors
+  The computer choice is randomly generated
+  Both words are formatted to have the first letter capitalized
+  The two choices are compared in if/elseif statements
+  Depending on the outcome, an alert is sent stating who won
+  A counter is added to each time the player wins
+  The counter's final value is the sole return
+
+The second function uses an if/else to determine who won, then alerts the player of the final score
+
+
 
 
 
