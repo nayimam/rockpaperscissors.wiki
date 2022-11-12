@@ -48,9 +48,9 @@ The function game() will take playerSelection and computerSelection as parameter
 `print(to user "You " + result! winner "beats" loser`)
 
 
-#Second version: 5 rounds with a tally
+# Second version: 5 rounds with a tally
 
-##Pseudocode
+## Pseudocode
 The final version of my initial, one-round game code works this way:
 
 * Prompts player selection
