@@ -12,6 +12,7 @@ The two choices will be compared, and based on a set of defined winning and losi
 
 The user will get an alert telling them "You win/lose! Winning choice beats losing choice."
 
+
 #Pseudocode
 
 ## For the first iteration, the game will have one round
@@ -47,6 +48,22 @@ The function game() will take playerSelection and computerSelection as parameter
 `print(to user "You " + result! winner "beats" loser`)
 
 
+#Second version: 5 rounds with a tally
+
+##Pseudocode
+The final version of my initial, one-round game code works this way:
+
+* Prompts player selection
+* Puts the player selection string in all lowercase
+* Creates the list of computer options
+* Function to randomize the computer's choice
+* Function to play a round of the game and determines if the user won
+* Function to capitalize the first letter of the player and computer selection
+* Function to report the results to the player
+
+The next iteration of the game will be more complex.
+
+I will need to use a for loop to play 5 rounds of the game, then keep a score, and report the final tally to the user.
 
 
 
